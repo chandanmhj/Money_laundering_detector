@@ -1,4 +1,7 @@
-<div 
+# The Fraud Hunter
+
+Explore transaction patterns, possible money mule networks and suspicious transfers in a financial investigation dashboard.
+
 ## Run Locally
 
 **Prerequisites:**  Node.js
